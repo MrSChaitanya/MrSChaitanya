@@ -1,14 +1,18 @@
 <p align="center"><img src="assets/banner.png" alt="Chaitanya: data science word cloud" width="100%"></p>
 
-<h1 align="center">🕵️ Chaitanya | Data Detective</h1>
-<h3 align="center">Machine Learning · Deep Learning · Data Science · SQL</h3>
+> *"It is a capital mistake to theorize before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts."*<br>
+> — **Sherlock Holmes**, *A Scandal in Bohemia*
 
-> *"It is a capital mistake to theorize before one has data."*<br>
-> Sherlock Holmes, *A Scandal in Bohemia*
+### Hi there, I'm Chaitanya 🔎
 
-Behind every dataset lies a mystery. I gather the clues, question the usual suspects and follow the evidence until the truth has nowhere left to hide.
+Growing up on **Sherlock Holmes** and **Hercule Poirot**, I was always hooked on the exact same moment in every story: when a tiny, overlooked clue changes the entire case.
 
-**Always curious, always learning, and always ready to turn data into useful answers.**
+Today, I treat data science the exact same way. To me, every messy dataset is an unsolved mystery—full of missing pieces, red herrings, and hidden patterns waiting to be uncovered. Instead of jumping to conclusions or forcing a model to fit an assumption, I start by interrogating the evidence: cleaning the noise, digging through exploratory analysis, and letting the data tell the real story.
+
+### 🕵️‍♂️ How I Investigate
+* **Gathering the Evidence:** Data wrangling, feature engineering, and handling missing or imbalanced records with Python, pandas, and SQL.
+* **Testing Hypotheses:** Building, validating, and stress-testing machine learning models so the metrics reflect reality—not wishful thinking.
+* **Presenting the Case:** Translating complex findings into clear visual stories and actionable decisions.
 
 ## 📁 Solved Cases
 
@@ -32,6 +36,3 @@ An upcoming **hybrid music recommendation system** that combines:
 
 ## 🧰 The Investigation Kit
 Python · SQL · Pandas · NumPy · scikit-learn · XGBoost · TensorFlow · Streamlit · Flask · Selenium · LangChain · ChromaDB · Excel · Power BI · Microsoft Fabric
-
-## 🧭 My Method
-**Observe → Question → Test → Reveal**
