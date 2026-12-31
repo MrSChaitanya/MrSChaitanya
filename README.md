@@ -30,7 +30,7 @@ Today, I treat data science the exact same way. To me, every messy dataset is an
 Big Data technologies and Time Series Analysis
 
 ## 🎵 Next Case: The Perfect Playlist
-An upcoming **hybrid music recommendation system** that combines:
+An upcoming **Hybrid Music Recommendation System** that combines:
 - **Collaborative filtering:** learns from what similar listeners enjoy
 - **Content-based filtering:** matches songs by their own features
 
