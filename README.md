@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Chaitanya: data science word cloud" width="100%"></p>
+<p align="center"><img src="assets/sherlock holmes.jpg" alt="Chaitanya: data science word cloud" width="100%"></p>
 
 > *"It is a capital mistake to theorize before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts."*<br>
 > — **Sherlock Holmes**, *A Scandal in Bohemia*
